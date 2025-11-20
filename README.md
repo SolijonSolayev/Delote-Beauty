@@ -5,7 +5,6 @@
 
 ## Texnologiyalar
 - React
-- Tailwind CSS
 - Vercel
 
 ## Ishga tushirish
